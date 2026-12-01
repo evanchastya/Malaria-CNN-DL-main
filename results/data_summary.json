@@ -1,0 +1,52 @@
+{
+  "files_scanned": 27558,
+  "corrupted": 0,
+  "duplicate_groups": 0,
+  "duplicates_dropped": 0,
+  "conflicting_label_groups": 0,
+  "images_used": 27558,
+  "class_counts": {
+    "Uninfected": 13779,
+    "Parasitized": 13779
+  },
+  "patients": 200,
+  "images_per_patient": {
+    "min": 65,
+    "median": 85.5,
+    "max": 702
+  },
+  "patients_per_class": {
+    "Uninfected": 200,
+    "Parasitized": 150
+  },
+  "width": {
+    "min": 46,
+    "median": 130.0,
+    "max": 394
+  },
+  "height": {
+    "min": 40,
+    "median": 130.0,
+    "max": 385
+  },
+  "splits": {
+    "train": {
+      "images": 19579,
+      "patients": 141,
+      "Uninfected": 9667,
+      "Parasitized": 9912
+    },
+    "val": {
+      "images": 3961,
+      "patients": 29,
+      "Uninfected": 2069,
+      "Parasitized": 1892
+    },
+    "test": {
+      "images": 4018,
+      "patients": 30,
+      "Uninfected": 2043,
+      "Parasitized": 1975
+    }
+  }
+}
